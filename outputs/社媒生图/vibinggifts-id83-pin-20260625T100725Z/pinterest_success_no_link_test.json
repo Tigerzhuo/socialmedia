@@ -1,0 +1,46 @@
+{
+  "workflow": "vibinggifts_pinterest_publish_failure_diagnosis",
+  "status": "published_after_omitting_unreachable_link",
+  "created_at": "2026-06-28T18:25:00+08:00",
+  "spreadsheet_id": "1Pac4WID59t43f2-FBEt4KqL1RifXJW68Bk7FGrsfifM",
+  "sheet_name": "图片审核",
+  "row_id": "83",
+  "site": "vibinggifts",
+  "platform": "pinterest",
+  "successful_postiz_post_id": "cmqxn78m705l4ke0y03vocohn",
+  "successful_pinterest_url": "https://www.pinterest.com/pin/1148417973753872401",
+  "successful_release_id": "1148417973753872401",
+  "successful_media_url": "https://uploads.postiz.com/pjJY04RzLQ.png",
+  "successful_board": {
+    "name": "Personalized Billiards Gifts",
+    "id": "1148418042420837451"
+  },
+  "failed_attempts": [
+    {
+      "postiz_post_id": "cmqxmk6ot05jpke0ya32ke7id",
+      "state": "ERROR",
+      "board_value": "personalized-billiards-gifts",
+      "target_url": "https://vibinggifts.com/",
+      "release_id": null
+    },
+    {
+      "postiz_post_id": "cmqxn1d4n05koke0yb5aba9ej",
+      "state": "ERROR",
+      "board_value": "1148418042420837451",
+      "target_url": "https://vibinggifts.com/",
+      "release_id": null
+    }
+  ],
+  "diagnosis": {
+    "image_url_reachable": true,
+    "board_id_valid": true,
+    "vibinggifts_homepage_reachable": false,
+    "vibinggifts_homepage_curl_error": "Could not resolve host: vibinggifts.com",
+    "root_cause": "Pinterest rejected/failed the post when a link to the currently unreachable VibingGifts domain was included. The same image, account, and board published successfully when the link field was omitted."
+  },
+  "next_rules": [
+    "For Pinterest tests before VibingGifts is live, omit the link field instead of using https://vibinggifts.com/.",
+    "For formal publishing, only include target_url after the URL resolves publicly and returns a normal HTTP 200/3xx response.",
+    "Use numeric Pinterest board ids returned by Postiz list-boards; do not use board slugs as board ids."
+  ]
+}

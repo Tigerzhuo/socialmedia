@@ -1,0 +1,40 @@
+{
+  "workflow": "vibinggifts_pinterest_now_publish_test",
+  "status": "postiz_now_submitted",
+  "created_at": "2026-06-28T00:00:00+08:00",
+  "spreadsheet_id": "1Pac4WID59t43f2-FBEt4KqL1RifXJW68Bk7FGrsfifM",
+  "sheet_name": "图片审核",
+  "row_id": "83",
+  "pin_status_at_action": "通过",
+  "site": "vibinggifts",
+  "platform": "pinterest",
+  "post_type": "now",
+  "image_file": "D:\\Backup\\Documents\\社媒组\\outputs\\社媒生图\\vibinggifts-id83-pin-20260625T100725Z\\generated_images\\id83_vibinggifts_pinterest_1024x1536_bright.png",
+  "keyword_source": "D:\\Backup\\Documents\\SEO内容\\项目记忆\\SEO内容\\Tiger-SEO\\关键词词库.md",
+  "keyword_section": "#定制桌球",
+  "keyword_used": "pool ball",
+  "pinterest": {
+    "account": "vibinggifts",
+    "integration_id": "cmokw04xy01dtlv0ydxe6nkmi",
+    "board_slug": "personalized-billiards-gifts",
+    "title": "Gold Engraved Pool Ball Gift for Game Rooms",
+    "description": "A gold engraved pool ball styled for a polished game room gift idea, with the custom initial detail kept front and center. Save this for billiards fans, birthday inspiration, or a personalized sports gift board.\n\nProduct link: https://vibinggifts.com/",
+    "target_url": "https://vibinggifts.com/",
+    "alt_text": "Gold engraved pool ball with a letter B displayed on a wooden stand in a warm game room setting"
+  },
+  "postiz_result": {
+    "post_id": "cmqxmk6ot05jpke0ya32ke7id",
+    "media_id": "8b307744-7f9c-4d66-8ee0-1b96b75295bf",
+    "media_url": "https://uploads.postiz.com/HxsdmadX6v.png"
+  },
+  "sheet_updates": {
+    "pinterest_postiz_post_id": "cmqxmk6ot05jpke0ya32ke7id",
+    "pinterest_publish_status": "published_or_queued_test",
+    "pinterest_scheduled_at": "2026-06-28 00:00:00 Asia/Shanghai"
+  },
+  "notes": [
+    "User explicitly requested a Pinterest publish test.",
+    "Postiz accepted the now publish request and returned a post id.",
+    "VibingGifts target URL is still the temporary homepage because the final site/product URL is not live."
+  ]
+}

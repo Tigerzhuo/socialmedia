@@ -1,0 +1,40 @@
+{
+  "posts": [
+    {
+      "id": "cmquebxx100mypl0y1to7zm1j",
+      "content": "A ring box is small, but it shapes one of the most photographed moments in a customer's life.\n\nFor jewelers and engagement ring brands, presentation can make the handoff feel more premium, more personal, and easier to photograph.\n\nThat is why I like wood and resin for proposal ring boxes: each piece has a natural grain pattern, a color story, and a keepsake quality after the proposal.\n\nI am especially interested in working with jewelers, bridal brands, and proposal businesses that want a more memorable client experience.\n\n#JewelryPresentation #EngagementRings #Gifting",
+      "publishDate": "2026-06-28T13:00:00.000Z",
+      "releaseURL": null,
+      "releaseId": null,
+      "state": "QUEUE",
+      "intervalInDays": null,
+      "group": "ba46298a-b96d-4a30-9d83-b9f9872540b2",
+      "creationMethod": "API",
+      "tags": [],
+      "integration": {
+        "id": "cmqtanqz700bsmv0ynglr3x1d",
+        "providerIdentifier": "linkedin",
+        "name": "Tiger Zhuo",
+        "picture": "https://uploads.postiz.com/B1aRisYNqa.png"
+      }
+    },
+    {
+      "id": "cmqxmk6ot05jpke0ya32ke7id",
+      "content": "<p>A gold engraved pool ball styled for a polished game room gift idea, with the custom initial detail kept front and center. Save this for billiards fans, birthday inspiration, or a personalized sports gift board.</p><p></p><p>Product link: https://dub.sh/gGE1nVO</p>",
+      "publishDate": "2026-06-28T10:15:00.000Z",
+      "releaseURL": null,
+      "releaseId": null,
+      "state": "ERROR",
+      "intervalInDays": null,
+      "group": "28748196-c350-4a5c-b812-8b7ca8a99727",
+      "creationMethod": "API",
+      "tags": [],
+      "integration": {
+        "id": "cmokw04xy01dtlv0ydxe6nkmi",
+        "providerIdentifier": "pinterest",
+        "name": "vibinggifts",
+        "picture": "https://uploads.postiz.com/dSVIetb30z.png"
+      }
+    }
+  ]
+}

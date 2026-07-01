@@ -1,0 +1,23 @@
+{
+  "created": 1782382115,
+  "data": [
+    {
+      "revised_prompt": "Create a Pinterest-ready vertical product lifestyle image for VibingGifts.\r\nUse image[0] as the mandatory product truth for the real product from Google Sheet id=83 J column.\r\nThe product is a gold-painted engraved billiards/pool ball gift item. Preserve the exact ball shape, visible number or markings, engraved/gold-painted areas, glossy finish, color placement, proportions, and all visible product details from the reference.\r\nShow one hero product in a premium pool table or game room gift scene, warm realistic lighting, shallow depth of field, polished but natural commercial photography.\r\nComposition: 2:3 vertical pin, product large and fully visible, enough clean negative space, no marketplace UI, no logo, no watermark, no price, no discount, no call-to-action text.\r\nProps may include a pool table surface, cue chalk, gift ribbon, or subtle game-room details, but they must not imply included accessories or change the product facts.\r\nDo not invent extra balls as the main product, do not change the product number/engraving, do not add unsupported personalization text, do not warp the ball, do not cover the engraved/gold details.\r\nNo script-added text or badge; if any text appears naturally in the scene, keep it minimal and not a claim.",
+      "url": "https://webstatic.aiproxy.vip/output/20260625/313/a59beb75-b131-49a6-ad14-705a0ea983c2/40315053-1b3f-4106-9b8e-999ada372243.png"
+    }
+  ],
+  "model": "gpt-image-2",
+  "usage": {
+    "prompt_tokens": 3070,
+    "completion_tokens": 0,
+    "total_tokens": 4175,
+    "input_tokens": 3070,
+    "output_tokens": 1105,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 2510,
+      "audio_tokens": 0,
+      "image_tokens": 560
+    }
+  }
+}

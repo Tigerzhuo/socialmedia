@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "updated_at": "2026-07-01",
+  "rules": [
+    {
+      "site": "vibinggifts",
+      "product_category_code": "18",
+      "product_category_description": "白色金漆雕刻桌球",
+      "product_line": "white_gold_engraved_billiards",
+      "target_url": "https://vibinggifts.com/products/personalized-white-gold-billiard-ball",
+      "notes": "White/gold personalized billiard ball product page. Use when 图片审核 row Website=vibinggifts and 产品类别=18 unless the row has a more specific target_url."
+    },
+    {
+      "site": "vibinggifts",
+      "product_category_code": "20",
+      "product_category_description": "黑色金漆雕刻桌球",
+      "product_line": "black_gold_engraved_billiards",
+      "target_url": "https://vibinggifts.com/products/personalized-black-gold-billiard-ball",
+      "notes": "Black/gold personalized billiard ball product page. Use when 图片审核 row Website=vibinggifts and 产品类别=20 unless the row has a more specific target_url."
+    },
+    {
+      "site": "vibinggifts",
+      "product_category_code": "21",
+      "product_category_description": "红色金漆雕刻桌球",
+      "product_line": "red_gold_engraved_billiards",
+      "target_url": "https://vibinggifts.com/products/personalized-red-gold-billiard-ball",
+      "notes": "Red/gold personalized billiard ball product page. Use when 图片审核 row Website=vibinggifts and 产品类别=21 unless the row has a more specific target_url."
+    }
+  ]
+}

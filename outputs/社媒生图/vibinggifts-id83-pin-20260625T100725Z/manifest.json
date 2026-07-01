@@ -1,0 +1,49 @@
+{
+  "workflow_trigger": "社媒生图",
+  "status": "generated_for_human_review",
+  "created_at": "2026-06-25T10:10:45.103Z",
+  "sheet": {
+    "spreadsheet_id": "1Pac4WID59t43f2-FBEt4KqL1RifXJW68Bk7FGrsfifM",
+    "sheet_name": "图片审核",
+    "row_id": "83",
+    "sheet_row": 2,
+    "site": "vibinggifts",
+    "platform": "pinterest",
+    "product_category_code": "18",
+    "product_category_description": "金漆雕刻桌球",
+    "j_reference_url": "https://i.ibb.co/dq4ZTC8/IMG-20260617-164251.jpg"
+  },
+  "image_slot": {
+    "platform_target_size": "Pinterest 2:3 vertical pin, 1K-level",
+    "api_supported_size": "1024x1536",
+    "requested_size": "1024x1536",
+    "actual_size": "1024x1536",
+    "final_export_size": "",
+    "model": "gpt-image-2",
+    "quality": "low"
+  },
+  "reference_lock": {
+    "source_column": "J 原图URL",
+    "reference_url": "https://i.ibb.co/dq4ZTC8/IMG-20260617-164251.jpg",
+    "local_reference_file": "D:\\Backup\\Documents\\社媒组\\outputs\\社媒生图\\vibinggifts-id83-pin-20260625T100725Z\\reference_originals\\id83_j_reference.jpg",
+    "reference_actual_size": "2296x4080",
+    "locked_status": "J reference locked before generation",
+    "locked_facts": "exact ball shape, visible markings/number, gold-painted or engraved details, glossy finish, proportions, color placement, and visible product structure"
+  },
+  "output_file": "D:\\Backup\\Documents\\社媒组\\outputs\\社媒生图\\vibinggifts-id83-pin-20260625T100725Z\\generated_images\\id83_vibinggifts_pinterest_1024x1536.png",
+  "prompt_file": "D:\\Backup\\Documents\\社媒组\\outputs\\社媒生图\\vibinggifts-id83-pin-20260625T100725Z\\prompt.txt",
+  "usage": {
+    "prompt_tokens": 3070,
+    "completion_tokens": 0,
+    "total_tokens": 4175,
+    "input_tokens": 3070,
+    "output_tokens": 1105,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 2510,
+      "audio_tokens": 0,
+      "image_tokens": 560
+    }
+  },
+  "next_step": "Human image review. Do not generate captions or publish until PIN状态 is manually set to 通过."
+}

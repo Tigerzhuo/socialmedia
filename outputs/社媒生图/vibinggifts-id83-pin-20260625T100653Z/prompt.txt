@@ -1,0 +1,8 @@
+Create a Pinterest-ready vertical product lifestyle image for VibingGifts.
+Use image[0] as the mandatory product truth for the real product from Google Sheet id=83 J column.
+The product is a gold-painted engraved billiards/pool ball gift item. Preserve the exact ball shape, visible number or markings, engraved/gold-painted areas, glossy finish, color placement, proportions, and all visible product details from the reference.
+Show one hero product in a premium pool table or game room gift scene, warm realistic lighting, shallow depth of field, polished but natural commercial photography.
+Composition: 2:3 vertical pin, product large and fully visible, enough clean negative space, no marketplace UI, no logo, no watermark, no price, no discount, no call-to-action text.
+Props may include a pool table surface, cue chalk, gift ribbon, or subtle game-room details, but they must not imply included accessories or change the product facts.
+Do not invent extra balls as the main product, do not change the product number/engraving, do not add unsupported personalization text, do not warp the ball, do not cover the engraved/gold details.
+No script-added text or badge; if any text appears naturally in the scene, keep it minimal and not a claim.
